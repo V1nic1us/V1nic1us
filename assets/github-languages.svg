@@ -1,17 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="850" viewBox="0 0 1280 850" role="img" aria-labelledby="title desc">
 <title id="title">GitHub · atividade e linguagens de V1nic1us</title>
-<desc id="desc">GitHub: 4252 contribuições em 365 dias; 87 repositórios com linguagens. Blocos proporcionais à atividade diária. Linguagens: proporção por bytes de código.</desc>
+<desc id="desc">GitHub: 4259 contribuições em 365 dias; 87 repositórios com linguagens. Blocos proporcionais à atividade diária. Linguagens: proporção por bytes de código.</desc>
 <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111324"/><stop offset="1" stop-color="#191226"/></linearGradient></defs>
 <rect x="1" y="1" width="1278" height="848" rx="24" fill="url(#bg)" stroke="#352943"/>
 <g font-family="DejaVu Sans, Segoe UI, sans-serif">
 <text x="42" y="43" fill="#c4b5fd" font-size="14" letter-spacing="3">V1nic1us / GITHUB</text>
 <text x="42" y="82" fill="#f8fafc" font-size="26" font-weight="700">Um ano construindo, um dia de cada vez.</text>
 <text x="42" y="110" fill="#a59bb5" font-size="12" letter-spacing="2">ATIVIDADE EM 3D  /  ÚLTIMOS 365 DIAS</text>
-<g class="day" data-date="2025-12-10" data-count="10"><title>2025-12-10: 10 contribuições</title>
-<polygon points="102.00,197.20 109.00,200.70 109.00,216.00 102.00,212.50" fill="#4c3a61" />
-<polygon points="109.00,200.70 116.00,197.20 116.00,212.50 109.00,216.00" fill="#5e4877" />
-<polygon points="109.00,193.70 116.00,197.20 109.00,200.70 102.00,197.20" fill="#77608e" />
-</g>
 <g class="day" data-date="2025-12-11" data-count="17"><title>2025-12-11: 17 contribuições</title>
 <polygon points="85.00,201.46 92.00,204.96 92.00,224.00 85.00,220.50" fill="#4c3a61" />
 <polygon points="92.00,204.96 99.00,201.46 99.00,220.50 92.00,224.00" fill="#5e4877" />
@@ -1727,10 +1722,10 @@
 <polygon points="942.00,584.79 949.00,581.29 949.00,604.50 942.00,608.00" fill="#5e4877" />
 <polygon points="942.00,577.79 949.00,581.29 942.00,584.79 935.00,581.29" fill="#77608e" />
 </g>
-<g class="day" data-date="2026-11-19" data-count="79"><title>2026-11-19: 79 contribuições</title>
-<polygon points="918.00,574.93 925.00,578.43 925.00,616.00 918.00,612.50" fill="#4c3a61" />
-<polygon points="925.00,578.43 932.00,574.93 932.00,612.50 925.00,616.00" fill="#5e4877" />
-<polygon points="925.00,571.43 932.00,574.93 925.00,578.43 918.00,574.93" fill="#77608e" />
+<g class="day" data-date="2026-11-19" data-count="81"><title>2026-11-19: 81 contribuições</title>
+<polygon points="918.00,574.49 925.00,577.99 925.00,616.00 918.00,612.50" fill="#4c3a61" />
+<polygon points="925.00,577.99 932.00,574.49 932.00,612.50 925.00,616.00" fill="#5e4877" />
+<polygon points="925.00,570.99 932.00,574.49 925.00,577.99 918.00,574.49" fill="#77608e" />
 </g>
 <g class="day" data-date="2026-11-20" data-count="0"><title>2026-11-20: 0 contribuições</title>
 <polygon points="901.00,617.50 908.00,621.00 908.00,624.00 901.00,620.50" fill="#221b2d" />
@@ -1792,10 +1787,10 @@
 <polygon points="993.00,600.10 1000.00,596.60 1000.00,612.50 993.00,616.00" fill="#5e4877" />
 <polygon points="993.00,593.10 1000.00,596.60 993.00,600.10 986.00,596.60" fill="#77608e" />
 </g>
-<g class="day" data-date="2026-12-02" data-count="39"><title>2026-12-02: 39 contribuições</title>
-<polygon points="969.00,593.21 976.00,596.71 976.00,624.00 969.00,620.50" fill="#4c3a61" />
-<polygon points="976.00,596.71 983.00,593.21 983.00,620.50 976.00,624.00" fill="#5e4877" />
-<polygon points="976.00,589.71 983.00,593.21 976.00,596.71 969.00,593.21" fill="#77608e" />
+<g class="day" data-date="2026-12-02" data-count="43"><title>2026-12-02: 43 contribuições</title>
+<polygon points="969.00,591.99 976.00,595.49 976.00,624.00 969.00,620.50" fill="#4c3a61" />
+<polygon points="976.00,595.49 983.00,591.99 983.00,620.50 976.00,624.00" fill="#5e4877" />
+<polygon points="976.00,588.49 983.00,591.99 976.00,595.49 969.00,591.99" fill="#77608e" />
 </g>
 <g class="day" data-date="2026-12-03" data-count="17"><title>2026-12-03: 17 contribuições</title>
 <polygon points="952.00,609.46 959.00,612.96 959.00,632.00 952.00,628.50" fill="#4c3a61" />
@@ -1817,20 +1812,25 @@
 <polygon points="1044.00,605.00 1051.00,601.50 1051.00,604.50 1044.00,608.00" fill="#292033" />
 <polygon points="1044.00,598.00 1051.00,601.50 1044.00,605.00 1037.00,601.50" fill="#30263e" />
 </g>
-<g class="day" data-date="2026-12-07" data-count="25"><title>2026-12-07: 25 contribuições</title>
-<polygon points="1020.00,590.05 1027.00,593.55 1027.00,616.00 1020.00,612.50" fill="#4c3a61" />
-<polygon points="1027.00,593.55 1034.00,590.05 1034.00,612.50 1027.00,616.00" fill="#5e4877" />
-<polygon points="1027.00,586.55 1034.00,590.05 1027.00,593.55 1020.00,590.05" fill="#77608e" />
+<g class="day" data-date="2026-12-07" data-count="26"><title>2026-12-07: 26 contribuições</title>
+<polygon points="1020.00,589.67 1027.00,593.17 1027.00,616.00 1020.00,612.50" fill="#4c3a61" />
+<polygon points="1027.00,593.17 1034.00,589.67 1034.00,612.50 1027.00,616.00" fill="#5e4877" />
+<polygon points="1027.00,586.17 1034.00,589.67 1027.00,593.17 1020.00,589.67" fill="#77608e" />
 </g>
 <g class="day" data-date="2026-12-08" data-count="0"><title>2026-12-08: 0 contribuições</title>
 <polygon points="1003.00,617.50 1010.00,621.00 1010.00,624.00 1003.00,620.50" fill="#221b2d" />
 <polygon points="1010.00,621.00 1017.00,617.50 1017.00,620.50 1010.00,624.00" fill="#292033" />
 <polygon points="1010.00,614.00 1017.00,617.50 1010.00,621.00 1003.00,617.50" fill="#30263e" />
 </g>
-<g class="day" data-date="2026-12-09" data-count="0"><title>2026-12-09: 0 contribuições</title>
-<polygon points="986.00,625.50 993.00,629.00 993.00,632.00 986.00,628.50" fill="#221b2d" />
-<polygon points="993.00,629.00 1000.00,625.50 1000.00,628.50 993.00,632.00" fill="#292033" />
-<polygon points="993.00,622.00 1000.00,625.50 993.00,629.00 986.00,625.50" fill="#30263e" />
+<g class="day" data-date="2026-12-09" data-count="10"><title>2026-12-09: 10 contribuições</title>
+<polygon points="986.00,613.20 993.00,616.70 993.00,632.00 986.00,628.50" fill="#4c3a61" />
+<polygon points="993.00,616.70 1000.00,613.20 1000.00,628.50 993.00,632.00" fill="#5e4877" />
+<polygon points="993.00,609.70 1000.00,613.20 993.00,616.70 986.00,613.20" fill="#77608e" />
+</g>
+<g class="day" data-date="2026-12-10" data-count="0"><title>2026-12-10: 0 contribuições</title>
+<polygon points="969.00,633.50 976.00,637.00 976.00,640.00 969.00,636.50" fill="#221b2d" />
+<polygon points="976.00,637.00 983.00,633.50 983.00,636.50 976.00,640.00" fill="#292033" />
+<polygon points="976.00,630.00 983.00,633.50 976.00,637.00 969.00,633.50" fill="#30263e" />
 </g>
 <text x="1060" y="126" fill="#c4b5fd" font-size="12" text-anchor="middle" letter-spacing="2">RITMO DA SEMANA</text>
 <polygon points="1060.00,219.50 1077.59,227.97 1081.94,247.01 1069.76,262.27 1050.24,262.27 1038.06,247.01 1042.41,227.97" fill="none" stroke="#544065" stroke-dasharray="4 5"/>
@@ -1844,7 +1844,7 @@
 <text x="1012.36" y="344.93" fill="#bcb0cb" font-size="12" text-anchor="middle">Sex</text>
 <text x="952.95" y="270.43" fill="#bcb0cb" font-size="12" text-anchor="middle">Sáb</text>
 <text x="974.15" y="177.54" fill="#bcb0cb" font-size="12" text-anchor="middle">Dom</text>
-<polygon points="1060.00,156.75 1130.36,185.89 1110.08,253.43 1078.72,280.87 1043.69,275.88 1039.24,246.74 1053.81,237.06" fill="#f472b6" fill-opacity="0.35" stroke="#f9a8d4" stroke-width="2"/>
+<polygon points="1060.00,156.67 1130.36,185.89 1110.39,253.50 1078.79,281.01 1043.69,275.88 1039.24,246.74 1053.81,237.06" fill="#f472b6" fill-opacity="0.35" stroke="#f9a8d4" stroke-width="2"/>
 <text x="44" y="516" fill="#c4b5fd" font-size="12" letter-spacing="2">LINGUAGENS MAIS USADAS</text>
 <circle cx="157" cy="648" r="86" fill="none" stroke="#30263e" stroke-width="35"/>
 <circle class="language-slice" cx="157" cy="648" r="86" fill="none" stroke="#c084fc" stroke-width="35" stroke-dasharray="112.8429 540.3539" stroke-dashoffset="0.0000" transform="rotate(-90 157 648)"><title>JavaScript: 20.9%</title></circle>
@@ -1878,8 +1878,8 @@
 <text x="157" y="646" fill="#f8fafc" font-size="32" text-anchor="middle" font-weight="700">87</text>
 <text x="157" y="669" fill="#a59bb5" font-size="11" text-anchor="middle">repositórios</text>
 <text x="44" y="786" fill="#a59bb5" font-size="12" >Linguagens: proporção por bytes de código</text>
-<text x="1240" y="736" fill="#f9a8d4" font-size="30" text-anchor="end" font-weight="700">4.252 contribuições</text>
+<text x="1240" y="736" fill="#f9a8d4" font-size="30" text-anchor="end" font-weight="700">4.259 contribuições</text>
 <text x="1240" y="766" fill="#bcb0cb" font-size="15" text-anchor="end">226 dias ativos · pico de 661 em um dia</text>
-<text x="44" y="817" fill="#8e819e" font-size="11" >2025-12-10 → 2026-12-09</text>
-<text x="1240" y="817" fill="#8e819e" font-size="11" text-anchor="end">Atualizado: 2026-12-09 11:34 UTC</text>
+<text x="44" y="817" fill="#8e819e" font-size="11" >2025-12-11 → 2026-12-10</text>
+<text x="1240" y="817" fill="#8e819e" font-size="11" text-anchor="end">Atualizado: 2026-12-10 03:13 UTC</text>
 </g></svg>
